@@ -1,0 +1,18 @@
+Script started on 2026-05-18 23:46:51+03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="108" LINES="48"]
+Welcome back, esroman! Today is понедельник.
+]666;vte.shell.postexec=0\]7;file://hues/home/esroman\]0;esroman@hues:~\]666;vte.shell.precmd!\[?2004h]0;esroman@hues: ~[01;32mesroman@hues[00m:[01;34m~[00m$ [7mcat nginx_logs | wc -l[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccat nginx_logs | wc -l
+[?2004l]133;C\]666;vte.shell.preexec!\51462
+]666;vte.shell.postexec=0\]7;file://hues/home/esroman\]0;esroman@hues:~\]666;vte.shell.precmd!\[?2004h]0;esroman@hues: ~[01;32mesroman@hues[00m:[01;34m~[00m$ [7mcat nginx_logs | grep "200" | wc -l[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccat nginx_logs | grep "200" | wc -l
+[?2004l]133;C\]666;vte.shell.preexec!\4413
+]666;vte.shell.postexec=0\]7;file://hues/home/esroman\]0;esroman@hues:~\]666;vte.shell.precmd!\[?2004h]0;esroman@hues: ~[01;32mesroman@hues[00m:[01;34m~[00m$ cat nginx_logs | grep "200" | wc -lwc -l[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[14Phistory man headuniqcsort[1Pawk[3Pexithistory cat nginx_logs | grep -oE "400|401|402|403|404|405|406|407|408|409|410|411|412|413|414|415|416|417|418|419|421|422|423|424|425|426|428|429|431|449|451|499|500|501|502|503|504|505|506|507|508|509|510|511|520|521|522|523|524|525|526" | wc -l
+[?2004l]133;C\]666;vte.shell.preexec!\34031
+]666;vte.shell.postexec=0\]7;file://hues/home/esroman\]0;esroman@hues:~\]666;vte.shell.precmd!\[?2004h]0;esroman@hues: ~[01;32mesroman@hues[00m:[01;34m~[00m$ [7mcat nginx_logs | awk '{print $1}' | sort | uniq -c | sort -rn | head -n 5[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccat nginx_logs | awk '{print $1}' | sort | uniq -c | sort -rn | head -n 5
+[?2004l]133;C\]666;vte.shell.preexec!\   2350 216.46.173.126
+   1720 180.179.174.219
+   1439 204.77.168.241
+   1365 65.39.197.164
+   1202 80.91.33.133
+]666;vte.shell.postexec=0\]7;file://hues/home/esroman\]0;esroman@hues:~\]666;vte.shell.precmd!\[?2004h]0;esroman@hues: ~[01;32mesroman@hues[00m:[01;34m~[00m$ exit
+[?2004l]133;C\]666;vte.shell.preexec!\exit
+
+Script done on 2026-05-18 23:48:51+03:00 [COMMAND_EXIT_CODE="0"]
